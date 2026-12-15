@@ -1,3 +1,4 @@
+import PublicAnalytics from "@/components/PublicAnalytics";
 import publishedIssue from "@/data/published-issue.json";
 
 export const dynamic = "force-static";
@@ -20,6 +21,7 @@ export default function Home() {
           </a>
         </section>
       </article>
+      <PublicAnalytics />
     </main>
   );
 }

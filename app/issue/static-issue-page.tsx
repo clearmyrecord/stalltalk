@@ -1,3 +1,4 @@
+import PublicAnalytics from "@/components/PublicAnalytics";
 import { headers } from "next/headers";
 import publishedIssue from "@/data/published-issue.json";
 import publishedAds from "@/data/published-ads.json";
@@ -47,6 +48,7 @@ export function StaticIssuePage({
         </section>
         <PublicationFooter />
       </article>
+      <PublicAnalytics />
     </main>
   );
 }
